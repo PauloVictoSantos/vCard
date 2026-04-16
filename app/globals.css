@@ -1,0 +1,16 @@
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pmpf-navy: #0a1240;
+  --pmpf-blue: #1e3a8a;
+  --pmpf-electric: #2563eb;
+  --pmpf-sky: #3b82f6;
+  --pmpf-light: #60a5fa;
+}
+
+* { box-sizing: border-box; }
+html, body { padding: 0; margin: 0; -webkit-font-smoothing: antialiased; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: var(--pmpf-sky); border-radius: 3px; }
